@@ -1,0 +1,148 @@
+.ethical-soul {
+  padding: 80px 40px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.ethical-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.ethical-image-wrapper {
+  position: relative;
+  border-radius: 24px;
+}
+
+.ethical-image {
+  width: 100%;
+  border-radius: 24px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+
+.ethical-badge {
+  position: absolute;
+  bottom: -30px;
+  right: -30px;
+  background-color: var(--color-accent);
+  color: #fff;
+  padding: 40px;
+  border-radius: 24px;
+  max-width: 260px;
+  box-shadow: 0 20px 40px rgba(26, 54, 39, 0.2);
+}
+
+.badge-title {
+  font-family: var(--font-body);
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.badge-text {
+  font-size: 13px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.section-title-large {
+  font-family: var(--font-heading);
+  font-size: 40px;
+  line-height: 1.2;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.ethical-desc {
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--color-text-secondary);
+  margin-bottom: 32px;
+}
+
+.ethical-list {
+  list-style: none;
+  margin-bottom: 40px;
+}
+
+.ethical-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 16px;
+  color: var(--color-text-primary);
+}
+
+.check-icon {
+  color: var(--color-accent);
+}
+
+@media (max-width: 1024px) {
+  .ethical-container {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  
+  .ethical-badge {
+    right: 20px;
+    bottom: -20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .ethical-soul {
+    padding: 40px 20px;
+  }
+
+  .ethical-container {
+    gap: 40px;
+  }
+
+  .section-title-large {
+    font-size: 32px;
+  }
+
+  .ethical-badge {
+    position: relative;
+    right: auto;
+    bottom: auto;
+    margin-top: -30px;
+    margin-left: 20px;
+    width: calc(100% - 40px);
+    max-width: none;
+    padding: 24px;
+  }
+}
+
+@media (max-width: 375px) {
+  .ethical-soul {
+    padding: 30px 16px;
+  }
+  
+  .section-title-large {
+    font-size: 26px;
+  }
+  
+  .ethical-desc {
+    font-size: 14px;
+  }
+  
+  .badge-title {
+    font-size: 18px;
+  }
+  
+  .badge-text {
+    font-size: 12px;
+  }
+  
+  .ethical-badge {
+    padding: 16px;
+    margin-left: 10px;
+    width: calc(100% - 20px);
+  }
+}

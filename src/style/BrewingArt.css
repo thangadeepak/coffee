@@ -1,0 +1,339 @@
+.brewing-art-page {
+  position: relative;
+  min-height: 100vh;
+  color: #1a1a1a;
+  overflow-x: hidden;
+}
+
+
+/* Hero Section */
+.brewing-hero {
+  text-align: center;
+  padding: 120px 40px 60px;
+  position: relative;
+  z-index: 1;
+}
+
+.brewing-eyebrow {
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  color: #c89666;
+  margin-bottom: 16px;
+  display: block;
+  text-transform: uppercase;
+}
+
+.brewing-title {
+  font-size: 56px;
+  font-family: var(--font-heading), 'Playfair Display', serif;
+  color: #1a3627;
+  margin-bottom: 24px;
+  font-weight: 700;
+}
+
+.brewing-subtitle {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  max-width: 650px;
+  margin: 0 auto 60px;
+}
+
+.brewing-hero-img-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.1);
+}
+
+.brewing-hero-img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.brewing-hero-img-container:hover .brewing-hero-img {
+  transform: scale(1.02);
+}
+
+/* Generic Section Styles */
+.brewing-section {
+  padding: 100px 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.brewing-content-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.brewing-framed-img {
+  width: 100%;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+  display: block;
+}
+
+.brewing-text-left h2 {
+  font-family: var(--font-heading), 'Playfair Display', serif;
+  font-size: 36px;
+  color: #1a3627;
+  margin-bottom: 24px;
+}
+
+.brewing-text-left p {
+  font-size: 15px;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 40px;
+}
+
+.elements-grid {
+  display: grid;
+  gap: 30px;
+}
+
+.element-item h3 {
+  font-size: 18px;
+  color: #1a1a1a;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.element-item p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 0;
+}
+
+/* Brewing Methods */
+.brewing-methods {
+  padding: 100px 40px;
+  background-color: #f4f0ec;
+  position: relative;
+  z-index: 1;
+}
+
+.methods-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.methods-header h2 {
+  font-family: var(--font-heading), 'Playfair Display', serif;
+  font-size: 36px;
+  color: #1a3627;
+  margin-bottom: 16px;
+}
+
+.methods-header p {
+  font-size: 15px;
+  color: #666;
+}
+
+.methods-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.method-card {
+  background: #1a3627;
+  padding: 50px 30px;
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.method-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.2);
+  border-color: rgba(200, 150, 102, 0.3);
+}
+
+.method-num {
+  font-size: 64px;
+  font-weight: 800;
+  color: rgba(255, 255, 255, 0.05);
+  font-family: var(--font-heading), 'Playfair Display', serif;
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  line-height: 1;
+}
+
+.method-icon {
+  width: 60px;
+  height: 60px;
+  margin: 0 0 24px -10px;
+  color: #c89666;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.method-card:hover .method-icon {
+  transform: rotate(15deg) scale(1.1);
+}
+
+.method-card h3 {
+  font-size: 20px;
+  margin-bottom: 16px;
+  color: #c89666;
+  font-weight: 600;
+  position: relative;
+  z-index: 2;
+}
+
+.method-card p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #f4f0ec;
+  position: relative;
+  z-index: 2;
+}
+
+.method-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  background: linear-gradient(to right, #c89666, #ffffff);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.4s ease;
+}
+
+.method-card:hover::before {
+  transform: scaleX(1);
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.method-card {
+  animation: fadeInUp 0.8s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
+  opacity: 0;
+}
+
+.method-card:nth-child(1) { animation-delay: 0.2s; }
+.method-card:nth-child(2) { animation-delay: 0.4s; }
+.method-card:nth-child(3) { animation-delay: 0.6s; }
+
+/* Quote Section */
+.brewing-quote {
+  padding: 120px 40px;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.quote-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.quote-mark {
+  font-family: var(--font-heading), serif;
+  font-size: 80px;
+  color: rgba(26, 54, 39, 0.1);
+  display: block;
+  line-height: 0;
+  margin-bottom: 40px;
+}
+
+.quote-text {
+  font-family: var(--font-heading), 'Playfair Display', serif;
+  font-size: 32px;
+  line-height: 1.5;
+  color: #1a3627;
+  font-style: italic;
+  margin-bottom: 30px;
+}
+
+.quote-author {
+  font-size: 12px;
+  letter-spacing: 3px;
+  color: #c89666;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .brewing-content-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .methods-grid {
+    grid-template-columns: 1fr;
+    max-width: 500px;
+  }
+  
+  .brewing-title {
+    font-size: 40px;
+  }
+  
+  .brewing-hero-img {
+    height: 350px;
+  }
+}
+
+@media (max-width: 600px) {
+  .brewing-hero {
+    padding: 80px 20px 40px;
+  }
+  
+  .brewing-title {
+    font-size: 32px;
+  }
+  
+  .brewing-subtitle {
+    font-size: 14px;
+  }
+  
+  .brewing-section, .brewing-methods, .brewing-quote {
+    padding: 60px 20px;
+  }
+  
+  .brewing-text-left h2, .methods-header h2 {
+    font-size: 28px;
+  }
+  
+  .quote-text {
+    font-size: 24px;
+  }
+}
